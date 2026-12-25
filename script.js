@@ -120,7 +120,7 @@ function pointerDown(event) {
   if (!card.classList.contains("active") || isAnimating) return;
 
   // Inputs and buttons should work normally, not trigger dragging.
-  if (event.target.closest("input, button, textarea, select")) {
+  if (event.target.closest("input, button, textarea, select, a")) {
     return;
   }
 
