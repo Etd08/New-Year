@@ -784,3 +784,16 @@ body.dragging-background {
   text-decoration: none;
   opacity: .75;
 }
+
+/* Card deck: cards under the top one, and cards in the air */
+
+.card.in-deck,
+.card.flying {
+  opacity: 1;
+  visibility: visible;
+}
+
+.card.flying {
+  pointer-events: none;
+  transition: none;
+}
